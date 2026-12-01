@@ -1,6 +1,6 @@
 {
  "meta": {
-  "titulo": "Menú Casa – rotación orientativa de 8 semanas",
+  "titulo": "Menú Casa – rotación orientativa de 10 semanas (S1–S10)",
   "raciones": "4 personas (≈4,5 raciones)",
   "fechas": "no atado a fechas: Día 1 = el día que empieces",
   "fuente_precios": "tienda.mercadona.es, almacén 3683, CP 24005, 14/11/2026"
@@ -16,7 +16,9 @@
   "manzanas": 1000,
   "mandarinas": 500,
   "platano": 8,
-  "copos_avena": 400
+  "copos_avena": 400,
+  "cafe_capuchino": 4,
+  "cafe_capsulas": 8
  },
  "catalogo": {
   "arroz_redondo": {
@@ -1074,6 +1076,28 @@
    "tienda": "M",
    "seccion": "Fruta y verdura",
    "corto": "plátano"
+  },
+  "cafe_capuchino": {
+   "nombre": "Café en cápsula cappuccino Hacendado (Dolce Gusto, 8 cáps.)",
+   "mercadona_id": "52775",
+   "precio": 3.35,
+   "envase": 8,
+   "unidad": "ud",
+   "perecedero": false,
+   "tienda": "M",
+   "seccion": "Despensa",
+   "corto": "cápsulas de cappuccino"
+  },
+  "cafe_capsulas": {
+   "nombre": "Café en cápsula classic Hacendado (Dolce Gusto, 16 cáps.)",
+   "mercadona_id": "13634",
+   "precio": 3.35,
+   "envase": 16,
+   "unidad": "ud",
+   "perecedero": false,
+   "tienda": "M",
+   "seccion": "Despensa",
+   "corto": "cápsulas de café"
   }
  },
  "recetas": {
@@ -3686,7 +3710,7 @@
      ]
     }
    ],
-   "total_compra": 165.78
+   "total_compra": 172.48
   },
   {
    "semana": 2,
@@ -3804,7 +3828,7 @@
      ]
     }
    ],
-   "total_compra": 117.88
+   "total_compra": 124.58
   },
   {
    "semana": 4,
@@ -3920,7 +3944,7 @@
      ]
     }
    ],
-   "total_compra": 120.36
+   "total_compra": 127.06
   },
   {
    "semana": 6,
@@ -3951,15 +3975,15 @@
     {
      "n": 4,
      "comida": "l_patatas_riojana",
-     "cena": "FESTIVO",
-     "libre": true,
+     "cena": "c_pavo_plancha",
+     "libre": false,
      "victspera": []
     },
     {
      "n": 5,
-     "comida": "FESTIVO",
+     "comida": "l_salmon_horno",
      "cena": "c_crema_verduras",
-     "libre": true,
+     "libre": false,
      "victspera": []
     },
     {
@@ -3979,7 +4003,7 @@
      "victspera": []
     }
    ],
-   "total_compra": 89.06
+   "total_compra": 109.1
   },
   {
    "semana": 7,
@@ -4008,15 +4032,15 @@
     {
      "n": 4,
      "comida": "l_mejillones",
-     "cena": "FESTIVO",
-     "libre": true,
+     "cena": "c_pisto_huevos",
+     "libre": false,
      "victspera": []
     },
     {
      "n": 5,
-     "comida": "FESTIVO",
+     "comida": "l_chuletas_arroz",
      "cena": "c_crema_calabaza_tostadas",
-     "libre": true,
+     "libre": false,
      "victspera": []
     },
     {
@@ -4036,7 +4060,7 @@
      ]
     }
    ],
-   "total_compra": 108.47
+   "total_compra": 128.65
   },
   {
    "semana": 8,
@@ -4057,9 +4081,9 @@
     },
     {
      "n": 3,
-     "comida": "FESTIVO",
+     "comida": "l_pollo_arroz",
      "cena": "c_sandwiches",
-     "libre": true,
+     "libre": false,
      "victspera": []
     },
     {
@@ -4088,10 +4112,129 @@
      "comida": "l_costillas_horno",
      "cena": "c_sopa_ajo",
      "libre": false,
+     "victspera": [
+      "Poner las alubias en remojo"
+     ]
+    }
+   ],
+   "total_compra": 112.77
+  },
+  {
+   "semana": 9,
+   "dias": [
+    {
+     "n": 1,
+     "comida": "l_alubias_chorizo",
+     "cena": "c_tacos_pollo_coleslaw",
+     "libre": false,
+     "victspera": []
+    },
+    {
+     "n": 2,
+     "comida": "l_pure_lomo_teriyaki",
+     "cena": "c_patatas_horno_huevo",
+     "libre": false,
+     "victspera": []
+    },
+    {
+     "n": 3,
+     "comida": "l_espaguetis_carbonara",
+     "cena": "c_revuelto_champi_jamon",
+     "libre": false,
+     "victspera": [
+      "Pasar la merluza del congelador a la nevera"
+     ]
+    },
+    {
+     "n": 4,
+     "comida": "l_merluza_horno",
+     "cena": "c_wraps_pavo",
+     "libre": false,
+     "victspera": []
+    },
+    {
+     "n": 5,
+     "comida": "l_lentejas_arroz",
+     "cena": "c_arroz_tres_delicias",
+     "libre": false,
+     "victspera": []
+    },
+    {
+     "n": 6,
+     "comida": "l_hamburguesas",
+     "cena": "c_pizza_fina_tortilla",
+     "libre": false,
+     "victspera": []
+    },
+    {
+     "n": 7,
+     "comida": "l_macarrones_bolonesa",
+     "cena": "c_ensaladilla",
+     "libre": false,
+     "victspera": [
+      "Poner los garbanzos en remojo",
+      "Pasar la merluza del congelador a la nevera"
+     ]
+    }
+   ],
+   "total_compra": 112.48
+  },
+  {
+   "semana": 10,
+   "dias": [
+    {
+     "n": 1,
+     "comida": "l_garbanzos_chorizo",
+     "cena": "c_merluza_empanada",
+     "libre": false,
+     "victspera": []
+    },
+    {
+     "n": 2,
+     "comida": "l_pollo_pimientos",
+     "cena": "c_crema_calabaza_tostadas",
+     "libre": false,
+     "victspera": []
+    },
+    {
+     "n": 3,
+     "comida": "l_lentejas",
+     "cena": "c_judias_patata_huevo",
+     "libre": false,
+     "victspera": []
+    },
+    {
+     "n": 4,
+     "comida": "l_lomo_adobado",
+     "cena": "c_coliflor_gratinada",
+     "libre": false,
+     "victspera": []
+    },
+    {
+     "n": 5,
+     "comida": "l_sardinas",
+     "cena": "c_quesadillas",
+     "libre": false,
+     "victspera": []
+    },
+    {
+     "n": 6,
+     "comida": "l_patatas_riojana",
+     "cena": "c_tabla_hummus",
+     "libre": false,
+     "victspera": [
+      "Poner los garbanzos en remojo"
+     ]
+    },
+    {
+     "n": 7,
+     "comida": "l_cocido",
+     "cena": "c_sopa_ajo",
+     "libre": false,
      "victspera": []
     }
    ],
-   "total_compra": 106.68
+   "total_compra": 103.66
   }
  ],
  "compra": [
@@ -4591,6 +4734,30 @@
      "tienda": "M"
     },
     {
+     "clave": "cafe_capsulas",
+     "nombre": "Café en cápsula classic Hacendado (Dolce Gusto, 16 cáps.)",
+     "id": "13634",
+     "packs": 1,
+     "precio_unidad": 3.35,
+     "coste": 3.35,
+     "necesidad": 8,
+     "unidad": "ud",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "cafe_capuchino",
+     "nombre": "Café en cápsula cappuccino Hacendado (Dolce Gusto, 8 cáps.)",
+     "id": "52775",
+     "packs": 1,
+     "precio_unidad": 3.35,
+     "coste": 3.35,
+     "necesidad": 4,
+     "unidad": "ud",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
      "clave": "caldo_pollo",
      "nombre": "Caldo de pollo Hacendado 1 L",
      "id": "7313",
@@ -4867,7 +5034,7 @@
      "tienda": "M"
     }
    ],
-   "total": 165.78,
+   "total": 172.48,
    "desperdicio_perecedero": 0.8
   },
   {
@@ -5865,6 +6032,30 @@
      "tienda": "M"
     },
     {
+     "clave": "cafe_capsulas",
+     "nombre": "Café en cápsula classic Hacendado (Dolce Gusto, 16 cáps.)",
+     "id": "13634",
+     "packs": 1,
+     "precio_unidad": 3.35,
+     "coste": 3.35,
+     "necesidad": 8,
+     "unidad": "ud",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "cafe_capuchino",
+     "nombre": "Café en cápsula cappuccino Hacendado (Dolce Gusto, 8 cáps.)",
+     "id": "52775",
+     "packs": 1,
+     "precio_unidad": 3.35,
+     "coste": 3.35,
+     "necesidad": 4,
+     "unidad": "ud",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
      "clave": "copos_avena",
      "nombre": "Copos de avena Brüggen 800 g",
      "id": "86341",
@@ -5937,7 +6128,7 @@
      "tienda": "M"
     }
    ],
-   "total": 117.88,
+   "total": 124.58,
    "desperdicio_perecedero": 2.82
   },
   {
@@ -6875,6 +7066,30 @@
      "tienda": "M"
     },
     {
+     "clave": "cafe_capsulas",
+     "nombre": "Café en cápsula classic Hacendado (Dolce Gusto, 16 cáps.)",
+     "id": "13634",
+     "packs": 1,
+     "precio_unidad": 3.35,
+     "coste": 3.35,
+     "necesidad": 8,
+     "unidad": "ud",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "cafe_capuchino",
+     "nombre": "Café en cápsula cappuccino Hacendado (Dolce Gusto, 8 cáps.)",
+     "id": "52775",
+     "packs": 1,
+     "precio_unidad": 3.35,
+     "coste": 3.35,
+     "necesidad": 4,
+     "unidad": "ud",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
      "clave": "caldo_pollo",
      "nombre": "Caldo de pollo Hacendado 1 L",
      "id": "7313",
@@ -6995,7 +7210,7 @@
      "tienda": "M"
     }
    ],
-   "total": 120.36,
+   "total": 127.06,
    "desperdicio_perecedero": 1.0
   },
   {
@@ -7005,10 +7220,10 @@
      "clave": "calabacin",
      "nombre": "Calabacín verde",
      "id": "69338",
-     "packs": 3,
+     "packs": 4,
      "precio_unidad": 0.56,
-     "coste": 1.68,
-     "necesidad": 3,
+     "coste": 2.24,
+     "necesidad": 4,
      "unidad": "ud",
      "seccion": "Fruta y verdura",
      "tienda": "M"
@@ -7020,7 +7235,19 @@
      "packs": 3,
      "precio_unidad": 1.05,
      "coste": 3.15,
-     "necesidad": 2.4,
+     "necesidad": 3.0,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "limon",
+     "nombre": "Limón",
+     "id": "3210",
+     "packs": 2,
+     "precio_unidad": 0.43,
+     "coste": 0.86,
+     "necesidad": 2,
      "unidad": "ud",
      "seccion": "Fruta y verdura",
      "tienda": "M"
@@ -7032,7 +7259,7 @@
      "packs": 1,
      "precio_unidad": 5.3,
      "coste": 5.3,
-     "necesidad": 3500,
+     "necesidad": 5100,
      "unidad": "g",
      "seccion": "Fruta y verdura",
      "tienda": "M"
@@ -7065,10 +7292,10 @@
      "clave": "pimiento_verde",
      "nombre": "Pimiento verde",
      "id": "69312",
-     "packs": 2,
+     "packs": 3,
      "precio_unidad": 0.78,
-     "coste": 1.56,
-     "necesidad": 2,
+     "coste": 2.34,
+     "necesidad": 3,
      "unidad": "ud",
      "seccion": "Fruta y verdura",
      "tienda": "M"
@@ -7113,10 +7340,10 @@
      "clave": "tomate",
      "nombre": "Tomate ensalada (~273 g/ud)",
      "id": "69937",
-     "packs": 5,
+     "packs": 6,
      "precio_unidad": 0.68,
-     "coste": 3.4,
-     "necesidad": 1350,
+     "coste": 4.08,
+     "necesidad": 1620,
      "unidad": "g",
      "seccion": "Fruta y verdura",
      "tienda": "M"
@@ -7128,7 +7355,7 @@
      "packs": 1,
      "precio_unidad": 1.2,
      "coste": 1.2,
-     "necesidad": 850,
+     "necesidad": 1050,
      "unidad": "g",
      "seccion": "Fruta y verdura",
      "tienda": "M"
@@ -7141,6 +7368,18 @@
      "precio_unidad": 3.78,
      "coste": 3.78,
      "necesidad": 900,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "M"
+    },
+    {
+     "clave": "filete_pavo",
+     "nombre": "Filetes pechuga de pavo (~590 g)",
+     "id": "2794",
+     "packs": 1,
+     "precio_unidad": 5.16,
+     "coste": 5.16,
+     "necesidad": 590,
      "unidad": "g",
      "seccion": "Carne y pescado",
      "tienda": "M"
@@ -7168,6 +7407,18 @@
      "unidad": "g",
      "seccion": "Carne y pescado",
      "tienda": "M"
+    },
+    {
+     "clave": "salmon",
+     "nombre": "Lomos de salmón (Tifer/Lidl) – precio estimado/kg",
+     "id": null,
+     "packs": 1,
+     "precio_unidad": 12.0,
+     "coste": 12.0,
+     "necesidad": 800,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "T"
     },
     {
      "clave": "chorizo",
@@ -7410,12 +7661,24 @@
      "tienda": "M"
     }
    ],
-   "total": 89.06,
-   "desperdicio_perecedero": 0.67
+   "total": 109.1,
+   "desperdicio_perecedero": 0.04
   },
   {
    "semana": 7,
    "items": [
+    {
+     "clave": "calabacin",
+     "nombre": "Calabacín verde",
+     "id": "69338",
+     "packs": 1,
+     "precio_unidad": 0.56,
+     "coste": 0.56,
+     "necesidad": 1,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
     {
      "clave": "calabaza",
      "nombre": "Media calabaza cacahuete (~740 g)",
@@ -7459,7 +7722,7 @@
      "packs": 2,
      "precio_unidad": 1.05,
      "coste": 2.1,
-     "necesidad": 1.2,
+     "necesidad": 1.8,
      "unidad": "ud",
      "seccion": "Fruta y verdura",
      "tienda": "M"
@@ -7525,6 +7788,18 @@
      "tienda": "M"
     },
     {
+     "clave": "pimiento_rojo",
+     "nombre": "Pimiento rojo",
+     "id": "69310",
+     "packs": 1,
+     "precio_unidad": 0.58,
+     "coste": 0.58,
+     "necesidad": 1,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
      "clave": "pimiento_verde",
      "nombre": "Pimiento verde",
      "id": "69312",
@@ -7564,10 +7839,10 @@
      "clave": "tomate",
      "nombre": "Tomate ensalada (~273 g/ud)",
      "id": "69937",
-     "packs": 5,
+     "packs": 6,
      "precio_unidad": 0.68,
-     "coste": 3.4,
-     "necesidad": 1350,
+     "coste": 4.08,
+     "necesidad": 1620,
      "unidad": "g",
      "seccion": "Fruta y verdura",
      "tienda": "M"
@@ -7592,6 +7867,18 @@
      "precio_unidad": 4.1,
      "coste": 12.3,
      "necesidad": 1500,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "M"
+    },
+    {
+     "clave": "chuletas",
+     "nombre": "Chuletas aguja de cerdo (~740 g)",
+     "id": "4900",
+     "packs": 1,
+     "precio_unidad": 3.81,
+     "coste": 3.81,
+     "necesidad": 740,
      "unidad": "g",
      "seccion": "Carne y pescado",
      "tienda": "M"
@@ -7648,10 +7935,10 @@
      "clave": "huevos",
      "nombre": "Huevos grandes L (12 ud)",
      "id": "31504",
-     "packs": 2,
+     "packs": 3,
      "precio_unidad": 3.05,
-     "coste": 6.1,
-     "necesidad": 30,
+     "coste": 9.15,
+     "necesidad": 40,
      "unidad": "ud",
      "seccion": "Charcutería, lácteos y huevos",
      "tienda": "M"
@@ -7744,10 +8031,10 @@
      "clave": "pan_barra",
      "nombre": "Barra de pan",
      "id": "83202.1",
-     "packs": 5,
+     "packs": 7,
      "precio_unidad": 0.5,
-     "coste": 2.5,
-     "necesidad": 5,
+     "coste": 3.5,
+     "necesidad": 7,
      "unidad": "ud",
      "seccion": "Panadería",
      "tienda": "M"
@@ -7792,10 +8079,10 @@
      "clave": "arroz_largo",
      "nombre": "Arroz largo Hacendado 1 kg",
      "id": "5063",
-     "packs": 1,
+     "packs": 2,
      "precio_unidad": 1.2,
-     "coste": 1.2,
-     "necesidad": 750,
+     "coste": 2.4,
+     "necesidad": 1100,
      "unidad": "g",
      "seccion": "Despensa",
      "tienda": "M"
@@ -7809,6 +8096,30 @@
      "coste": 4.2,
      "necesidad": 5,
      "unidad": "lata",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "cafe_capsulas",
+     "nombre": "Café en cápsula classic Hacendado (Dolce Gusto, 16 cáps.)",
+     "id": "13634",
+     "packs": 1,
+     "precio_unidad": 3.35,
+     "coste": 3.35,
+     "necesidad": 8,
+     "unidad": "ud",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "cafe_capuchino",
+     "nombre": "Café en cápsula cappuccino Hacendado (Dolce Gusto, 8 cáps.)",
+     "id": "52775",
+     "packs": 1,
+     "precio_unidad": 3.35,
+     "coste": 3.35,
+     "necesidad": 4,
+     "unidad": "ud",
      "seccion": "Despensa",
      "tienda": "M"
     },
@@ -7885,6 +8196,18 @@
      "tienda": "M"
     },
     {
+     "clave": "pisto",
+     "nombre": "Fritada pisto Hacendado 380 g",
+     "id": "17112",
+     "packs": 2,
+     "precio_unidad": 1.3,
+     "coste": 2.6,
+     "necesidad": 760,
+     "unidad": "g",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
      "clave": "teriyaki",
      "nombre": "Salsa Teriyaki Hacendado 250 ml",
      "id": "17362",
@@ -7909,8 +8232,8 @@
      "tienda": "M"
     }
    ],
-   "total": 108.47,
-   "desperdicio_perecedero": 1.4
+   "total": 128.65,
+   "desperdicio_perecedero": 0.77
   },
   {
    "semana": 8,
@@ -7931,10 +8254,10 @@
      "clave": "lechuga",
      "nombre": "Lechuga iceberg",
      "id": "68130",
-     "packs": 3,
+     "packs": 4,
      "precio_unidad": 1.05,
-     "coste": 3.15,
-     "necesidad": 3.0,
+     "coste": 4.2,
+     "necesidad": 3.6,
      "unidad": "ud",
      "seccion": "Fruta y verdura",
      "tienda": "M"
@@ -7979,10 +8302,10 @@
      "clave": "pimiento_rojo",
      "nombre": "Pimiento rojo",
      "id": "69310",
-     "packs": 3,
+     "packs": 4,
      "precio_unidad": 0.58,
-     "coste": 1.74,
-     "necesidad": 3,
+     "coste": 2.32,
+     "necesidad": 4,
      "unidad": "ud",
      "seccion": "Fruta y verdura",
      "tienda": "M"
@@ -8015,12 +8338,24 @@
      "clave": "tomate",
      "nombre": "Tomate ensalada (~273 g/ud)",
      "id": "69937",
-     "packs": 6,
+     "packs": 7,
      "precio_unidad": 0.68,
-     "coste": 4.08,
-     "necesidad": 1620,
+     "coste": 4.76,
+     "necesidad": 1890,
      "unidad": "g",
      "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "contramuslo",
+     "nombre": "Contramuslos de pollo sin piel (~900 g)",
+     "id": "2777",
+     "packs": 1,
+     "precio_unidad": 3.78,
+     "coste": 3.78,
+     "necesidad": 1000,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
      "tienda": "M"
     },
     {
@@ -8222,7 +8557,7 @@
      "packs": 1,
      "precio_unidad": 4.1,
      "coste": 4.1,
-     "necesidad": 395,
+     "necesidad": 440,
      "unidad": "ml",
      "seccion": "Despensa",
      "tienda": "M"
@@ -8246,7 +8581,7 @@
      "packs": 1,
      "precio_unidad": 0.75,
      "coste": 0.75,
-     "necesidad": 1000,
+     "necesidad": 1800,
      "unidad": "ml",
      "seccion": "Despensa",
      "tienda": "M"
@@ -8324,24 +8659,977 @@
      "tienda": "M"
     }
    ],
-   "total": 106.68,
-   "desperdicio_perecedero": 0.04
+   "total": 112.77,
+   "desperdicio_perecedero": 0.47
+  },
+  {
+   "semana": 9,
+   "items": [
+    {
+     "clave": "ajo",
+     "nombre": "Ajos morados 250 g",
+     "id": "69297",
+     "packs": 1,
+     "precio_unidad": 1.85,
+     "coste": 1.85,
+     "necesidad": 35,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "calabaza",
+     "nombre": "Media calabaza cacahuete (~740 g)",
+     "id": "69853",
+     "packs": 1,
+     "precio_unidad": 2.22,
+     "coste": 2.22,
+     "necesidad": 740,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "cebolla",
+     "nombre": "Cebollas malla 2 kg",
+     "id": "69079",
+     "packs": 1,
+     "precio_unidad": 3.0,
+     "coste": 3.0,
+     "necesidad": 1100,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "champi",
+     "nombre": "Champiñones blancos 300 g",
+     "id": "26951",
+     "packs": 2,
+     "precio_unidad": 1.56,
+     "coste": 3.12,
+     "necesidad": 450,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "lechuga",
+     "nombre": "Lechuga iceberg",
+     "id": "68130",
+     "packs": 3,
+     "precio_unidad": 1.05,
+     "coste": 3.15,
+     "necesidad": 3.0,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "limon",
+     "nombre": "Limón",
+     "id": "3210",
+     "packs": 2,
+     "precio_unidad": 0.43,
+     "coste": 0.86,
+     "necesidad": 2,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "naranjas",
+     "nombre": "Naranjas bolsa 3 kg",
+     "id": "3277",
+     "packs": 1,
+     "precio_unidad": 4.65,
+     "coste": 4.65,
+     "necesidad": 1500,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "patata",
+     "nombre": "Patatas saco 5 kg",
+     "id": "69099",
+     "packs": 1,
+     "precio_unidad": 5.3,
+     "coste": 5.3,
+     "necesidad": 4400,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "pimiento_verde",
+     "nombre": "Pimiento verde",
+     "id": "69312",
+     "packs": 3,
+     "precio_unidad": 0.78,
+     "coste": 2.34,
+     "necesidad": 3,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "platano",
+     "nombre": "Plátano de Canarias IGP",
+     "id": "3819",
+     "packs": 8,
+     "precio_unidad": 0.49,
+     "coste": 3.92,
+     "necesidad": 8,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "repollo",
+     "nombre": "Medio repollo rizado (~800 g)",
+     "id": "68463",
+     "packs": 1,
+     "precio_unidad": 1.71,
+     "coste": 1.71,
+     "necesidad": 400,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "tomate",
+     "nombre": "Tomate ensalada (~273 g/ud)",
+     "id": "69937",
+     "packs": 6,
+     "precio_unidad": 0.68,
+     "coste": 4.08,
+     "necesidad": 1620,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "zanahoria",
+     "nombre": "Zanahorias bolsa 1 kg",
+     "id": "69586",
+     "packs": 1,
+     "precio_unidad": 1.2,
+     "coste": 1.2,
+     "necesidad": 950,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "carne_picada",
+     "nombre": "Preparado de carne picada vacuno y cerdo 500 g",
+     "id": "2869",
+     "packs": 2,
+     "precio_unidad": 4.1,
+     "coste": 8.2,
+     "necesidad": 1200,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "M"
+    },
+    {
+     "clave": "lomo_cerdo",
+     "nombre": "Lomo de cerdo fresco en filetes (carnicería Tifer/Lidl) – precio estimado/kg",
+     "id": null,
+     "packs": 1,
+     "precio_unidad": 6.5,
+     "coste": 6.5,
+     "necesidad": 800,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "T"
+    },
+    {
+     "clave": "merluza",
+     "nombre": "Filetes de merluza del Cabo sin piel Hacendado ultracongelados (tamaño del paquete estimado ~800 g)",
+     "id": "62228",
+     "packs": 1,
+     "precio_unidad": 5.3,
+     "coste": 5.3,
+     "necesidad": 800,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "M"
+    },
+    {
+     "clave": "pechuga_pollo",
+     "nombre": "Pechugas enteras de pollo (~630 g)",
+     "id": "3724",
+     "packs": 1,
+     "precio_unidad": 4.19,
+     "coste": 4.19,
+     "necesidad": 630,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "M"
+    },
+    {
+     "clave": "chorizo",
+     "nombre": "Chorizo oreado (~360 g)",
+     "id": "6048",
+     "packs": 1,
+     "precio_unidad": 2.48,
+     "coste": 2.48,
+     "necesidad": 150,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "huevos",
+     "nombre": "Huevos grandes L (12 ud)",
+     "id": "31504",
+     "packs": 3,
+     "precio_unidad": 3.05,
+     "coste": 9.15,
+     "necesidad": 35,
+     "unidad": "ud",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "jamon_york",
+     "nombre": "Maxi york Hacendado finas lonchas 500 g",
+     "id": "56115",
+     "packs": 1,
+     "precio_unidad": 2.2,
+     "coste": 2.2,
+     "necesidad": 450,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "leche",
+     "nombre": "Leche semidesnatada Hacendado 6 L",
+     "id": "10381",
+     "packs": 1,
+     "precio_unidad": 4.98,
+     "coste": 4.98,
+     "necesidad": 5000,
+     "unidad": "ml",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "mozzarella",
+     "nombre": "Mozzarella fresca de vaca Hacendado 250 g",
+     "id": "51050",
+     "packs": 2,
+     "precio_unidad": 0.9,
+     "coste": 1.8,
+     "necesidad": 500,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "panceta",
+     "nombre": "Panceta de cerdo pieza (~700 g)",
+     "id": "17944",
+     "packs": 1,
+     "precio_unidad": 2.73,
+     "coste": 2.73,
+     "necesidad": 350,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "queso_fresco",
+     "nombre": "Queso fresco batido 0% MG Hacendado 500 g",
+     "id": "51071",
+     "packs": 1,
+     "precio_unidad": 1.1,
+     "coste": 1.1,
+     "necesidad": 700,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "queso_rallado",
+     "nombre": "Queso rallado especial fundir Hacendado 400 g",
+     "id": "23622",
+     "packs": 1,
+     "precio_unidad": 1.9,
+     "coste": 1.9,
+     "necesidad": 340,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "yogur_griego",
+     "nombre": "Yogur griego natural Hacendado pack 6",
+     "id": "20559",
+     "packs": 2,
+     "precio_unidad": 1.45,
+     "coste": 2.9,
+     "necesidad": 12,
+     "unidad": "ud",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "yogur_natural",
+     "nombre": "Yogur natural 0% MG 0% azúcares Hacendado pack 6",
+     "id": "20210",
+     "packs": 1,
+     "precio_unidad": 1.05,
+     "coste": 1.05,
+     "necesidad": 8,
+     "unidad": "ud",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "pan_barra",
+     "nombre": "Barra de pan",
+     "id": "83202.1",
+     "packs": 5,
+     "precio_unidad": 0.5,
+     "coste": 2.5,
+     "necesidad": 5,
+     "unidad": "ud",
+     "seccion": "Panadería",
+     "tienda": "M"
+    },
+    {
+     "clave": "pan_molde",
+     "nombre": "Pan de molde blanco Hacendado (16 reb.)",
+     "id": "13810",
+     "packs": 1,
+     "precio_unidad": 0.8,
+     "coste": 0.8,
+     "necesidad": 16,
+     "unidad": "reb",
+     "seccion": "Panadería",
+     "tienda": "M"
+    },
+    {
+     "clave": "tortilla_trigo",
+     "nombre": "Tortillas de trigo Hacendado (10 ud)",
+     "id": "80859",
+     "packs": 3,
+     "precio_unidad": 1.15,
+     "coste": 3.45,
+     "necesidad": 26,
+     "unidad": "ud",
+     "seccion": "Panadería",
+     "tienda": "M"
+    },
+    {
+     "clave": "cafe_capsulas",
+     "nombre": "Café en cápsula classic Hacendado (Dolce Gusto, 16 cáps.)",
+     "id": "13634",
+     "packs": 1,
+     "precio_unidad": 3.35,
+     "coste": 3.35,
+     "necesidad": 8,
+     "unidad": "ud",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "cafe_capuchino",
+     "nombre": "Café en cápsula cappuccino Hacendado (Dolce Gusto, 8 cáps.)",
+     "id": "52775",
+     "packs": 1,
+     "precio_unidad": 3.35,
+     "coste": 3.35,
+     "necesidad": 4,
+     "unidad": "ud",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "caldo_pollo",
+     "nombre": "Caldo de pollo Hacendado 1 L",
+     "id": "7313",
+     "packs": 1,
+     "precio_unidad": 0.75,
+     "coste": 0.75,
+     "necesidad": 500,
+     "unidad": "ml",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "copos_avena",
+     "nombre": "Copos de avena Brüggen 800 g",
+     "id": "86341",
+     "packs": 1,
+     "precio_unidad": 1.3,
+     "coste": 1.3,
+     "necesidad": 400,
+     "unidad": "g",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "guisantes",
+     "nombre": "Guisantes extra Hacendado 390 g",
+     "id": "16416",
+     "packs": 1,
+     "precio_unidad": 0.95,
+     "coste": 0.95,
+     "necesidad": 585,
+     "unidad": "g",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "mayonesa",
+     "nombre": "Mayonesa Hacendado 500 ml",
+     "id": "13406",
+     "packs": 1,
+     "precio_unidad": 1.2,
+     "coste": 1.2,
+     "necesidad": 220,
+     "unidad": "ml",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "oregano",
+     "nombre": "Orégano Hacendado (buscar en Especias)",
+     "id": null,
+     "packs": 1,
+     "precio_unidad": 0.95,
+     "coste": 0.95,
+     "necesidad": 2,
+     "unidad": "g",
+     "seccion": "Despensa",
+     "tienda": "M?"
+    },
+    {
+     "clave": "tomate_triturado",
+     "nombre": "Tomate triturado Hacendado 800 g",
+     "id": "16043",
+     "packs": 2,
+     "precio_unidad": 1.0,
+     "coste": 2.0,
+     "necesidad": 1200,
+     "unidad": "g",
+     "seccion": "Despensa",
+     "tienda": "M"
+    }
+   ],
+   "total": 112.48,
+   "desperdicio_perecedero": 1.68
+  },
+  {
+   "semana": 10,
+   "items": [
+    {
+     "clave": "calabaza",
+     "nombre": "Media calabaza cacahuete (~740 g)",
+     "id": "69853",
+     "packs": 1,
+     "precio_unidad": 2.22,
+     "coste": 2.22,
+     "necesidad": 740,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "lechuga",
+     "nombre": "Lechuga iceberg",
+     "id": "68130",
+     "packs": 3,
+     "precio_unidad": 1.05,
+     "coste": 3.15,
+     "necesidad": 2.4,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "limon",
+     "nombre": "Limón",
+     "id": "3210",
+     "packs": 2,
+     "precio_unidad": 0.43,
+     "coste": 0.86,
+     "necesidad": 2,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "mandarinas",
+     "nombre": "Mandarinas bolsa 1,5 kg",
+     "id": "30501",
+     "packs": 1,
+     "precio_unidad": 3.53,
+     "coste": 3.53,
+     "necesidad": 500,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "manzanas",
+     "nombre": "Manzanas Golden bolsa ~1,6 kg",
+     "id": "3269",
+     "packs": 1,
+     "precio_unidad": 2.83,
+     "coste": 2.83,
+     "necesidad": 1000,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "patata",
+     "nombre": "Patatas saco 5 kg",
+     "id": "69099",
+     "packs": 1,
+     "precio_unidad": 5.3,
+     "coste": 5.3,
+     "necesidad": 5000,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "pepino",
+     "nombre": "Pepino",
+     "id": "69584",
+     "packs": 3,
+     "precio_unidad": 0.38,
+     "coste": 1.14,
+     "necesidad": 3,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "pimiento_rojo",
+     "nombre": "Pimiento rojo",
+     "id": "69310",
+     "packs": 4,
+     "precio_unidad": 0.58,
+     "coste": 2.32,
+     "necesidad": 4,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "pimiento_verde",
+     "nombre": "Pimiento verde",
+     "id": "69312",
+     "packs": 2,
+     "precio_unidad": 0.78,
+     "coste": 1.56,
+     "necesidad": 2,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "platano",
+     "nombre": "Plátano de Canarias IGP",
+     "id": "3819",
+     "packs": 8,
+     "precio_unidad": 0.49,
+     "coste": 3.92,
+     "necesidad": 8,
+     "unidad": "ud",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "repollo",
+     "nombre": "Medio repollo rizado (~800 g)",
+     "id": "68463",
+     "packs": 1,
+     "precio_unidad": 1.71,
+     "coste": 1.71,
+     "necesidad": 796,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "tomate",
+     "nombre": "Tomate ensalada (~273 g/ud)",
+     "id": "69937",
+     "packs": 5,
+     "precio_unidad": 0.68,
+     "coste": 3.4,
+     "necesidad": 1350,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "zanahoria",
+     "nombre": "Zanahorias bolsa 1 kg",
+     "id": "69586",
+     "packs": 1,
+     "precio_unidad": 1.2,
+     "coste": 1.2,
+     "necesidad": 1050,
+     "unidad": "g",
+     "seccion": "Fruta y verdura",
+     "tienda": "M"
+    },
+    {
+     "clave": "contramuslo",
+     "nombre": "Contramuslos de pollo sin piel (~900 g)",
+     "id": "2777",
+     "packs": 1,
+     "precio_unidad": 3.78,
+     "coste": 3.78,
+     "necesidad": 900,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "M"
+    },
+    {
+     "clave": "hueso_vacuno",
+     "nombre": "Hueso garrón (~290 g)",
+     "id": "58307",
+     "packs": 1,
+     "precio_unidad": 1.16,
+     "coste": 1.16,
+     "necesidad": 290,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "M"
+    },
+    {
+     "clave": "lomo_adobado",
+     "nombre": "Filetes lomo de cerdo adobado familiar (~980 g)",
+     "id": "5046",
+     "packs": 1,
+     "precio_unidad": 6.57,
+     "coste": 6.57,
+     "necesidad": 980,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "M"
+    },
+    {
+     "clave": "merluza",
+     "nombre": "Filetes de merluza del Cabo sin piel Hacendado ultracongelados (tamaño del paquete estimado ~800 g)",
+     "id": "62228",
+     "packs": 1,
+     "precio_unidad": 5.3,
+     "coste": 5.3,
+     "necesidad": 800,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "M"
+    },
+    {
+     "clave": "sardinas",
+     "nombre": "Sardina limpia sin cabeza (~200 g)",
+     "id": "81100.2",
+     "packs": 5,
+     "precio_unidad": 0.99,
+     "coste": 4.95,
+     "necesidad": 1000,
+     "unidad": "g",
+     "seccion": "Carne y pescado",
+     "tienda": "M"
+    },
+    {
+     "clave": "chorizo",
+     "nombre": "Chorizo oreado (~360 g)",
+     "id": "6048",
+     "packs": 1,
+     "precio_unidad": 2.48,
+     "coste": 2.48,
+     "necesidad": 550,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "huevos",
+     "nombre": "Huevos grandes L (12 ud)",
+     "id": "31504",
+     "packs": 2,
+     "precio_unidad": 3.05,
+     "coste": 6.1,
+     "necesidad": 30,
+     "unidad": "ud",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "hummus",
+     "nombre": "Hummus de garbanzos Hacendado 240 g",
+     "id": "80858",
+     "packs": 2,
+     "precio_unidad": 1.05,
+     "coste": 2.1,
+     "necesidad": 480,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "jamon_pavo",
+     "nombre": "Jamón de pavo Hacendado 500 g",
+     "id": "59218",
+     "packs": 1,
+     "precio_unidad": 2.85,
+     "coste": 2.85,
+     "necesidad": 300,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "jamon_york",
+     "nombre": "Maxi york Hacendado finas lonchas 500 g",
+     "id": "56115",
+     "packs": 1,
+     "precio_unidad": 2.2,
+     "coste": 2.2,
+     "necesidad": 460,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "leche",
+     "nombre": "Leche semidesnatada Hacendado 6 L",
+     "id": "10381",
+     "packs": 1,
+     "precio_unidad": 4.98,
+     "coste": 4.98,
+     "necesidad": 5500,
+     "unidad": "ml",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "nata",
+     "nombre": "Nata ligera para cocinar sin lactosa Hacendado 600 ml",
+     "id": "10320",
+     "packs": 1,
+     "precio_unidad": 2.4,
+     "coste": 2.4,
+     "necesidad": 100,
+     "unidad": "ml",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "queso_fresco",
+     "nombre": "Queso fresco batido 0% MG Hacendado 500 g",
+     "id": "51071",
+     "packs": 1,
+     "precio_unidad": 1.1,
+     "coste": 1.1,
+     "necesidad": 700,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "queso_lonchas",
+     "nombre": "Queso lonchas tierno de vaca Hacendado 300 g",
+     "id": "50543",
+     "packs": 1,
+     "precio_unidad": 2.5,
+     "coste": 2.5,
+     "necesidad": 80,
+     "unidad": "g",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "yogur_griego",
+     "nombre": "Yogur griego natural Hacendado pack 6",
+     "id": "20559",
+     "packs": 2,
+     "precio_unidad": 1.45,
+     "coste": 2.9,
+     "necesidad": 12,
+     "unidad": "ud",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "yogur_natural",
+     "nombre": "Yogur natural 0% MG 0% azúcares Hacendado pack 6",
+     "id": "20210",
+     "packs": 1,
+     "precio_unidad": 1.05,
+     "coste": 1.05,
+     "necesidad": 6,
+     "unidad": "ud",
+     "seccion": "Charcutería, lácteos y huevos",
+     "tienda": "M"
+    },
+    {
+     "clave": "pan_barra",
+     "nombre": "Barra de pan",
+     "id": "83202.1",
+     "packs": 6,
+     "precio_unidad": 0.5,
+     "coste": 3.0,
+     "necesidad": 6,
+     "unidad": "ud",
+     "seccion": "Panadería",
+     "tienda": "M"
+    },
+    {
+     "clave": "pan_molde",
+     "nombre": "Pan de molde blanco Hacendado (16 reb.)",
+     "id": "13810",
+     "packs": 1,
+     "precio_unidad": 0.8,
+     "coste": 0.8,
+     "necesidad": 24,
+     "unidad": "reb",
+     "seccion": "Panadería",
+     "tienda": "M"
+    },
+    {
+     "clave": "tortilla_trigo",
+     "nombre": "Tortillas de trigo Hacendado (10 ud)",
+     "id": "80859",
+     "packs": 1,
+     "precio_unidad": 1.15,
+     "coste": 1.15,
+     "necesidad": 8,
+     "unidad": "ud",
+     "seccion": "Panadería",
+     "tienda": "M"
+    },
+    {
+     "clave": "coliflor_cong",
+     "nombre": "Coliflor Hacendado ultracongelada 1 kg",
+     "id": "61231",
+     "packs": 1,
+     "precio_unidad": 1.8,
+     "coste": 1.8,
+     "necesidad": 1000,
+     "unidad": "g",
+     "seccion": "Congelados",
+     "tienda": "M"
+    },
+    {
+     "clave": "judias_verdes",
+     "nombre": "Judía verde plana Hacendado ultracongelada 1 kg",
+     "id": "61283",
+     "packs": 1,
+     "precio_unidad": 1.3,
+     "coste": 1.3,
+     "necesidad": 1000,
+     "unidad": "g",
+     "seccion": "Congelados",
+     "tienda": "M"
+    },
+    {
+     "clave": "aceite_oliva",
+     "nombre": "Aceite de oliva virgen extra Hacendado 1 L",
+     "id": "4740",
+     "packs": 1,
+     "precio_unidad": 4.1,
+     "coste": 4.1,
+     "necesidad": 390,
+     "unidad": "ml",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "arroz_largo",
+     "nombre": "Arroz largo Hacendado 1 kg",
+     "id": "5063",
+     "packs": 1,
+     "precio_unidad": 1.2,
+     "coste": 1.2,
+     "necesidad": 350,
+     "unidad": "g",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "caldo_pollo",
+     "nombre": "Caldo de pollo Hacendado 1 L",
+     "id": "7313",
+     "packs": 1,
+     "precio_unidad": 0.75,
+     "coste": 0.75,
+     "necesidad": 1500,
+     "unidad": "ml",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "laurel",
+     "nombre": "Hoja de laurel Hacendado 12 g",
+     "id": "47994",
+     "packs": 1,
+     "precio_unidad": 0.85,
+     "coste": 0.85,
+     "necesidad": 3,
+     "unidad": "g",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "lenteja",
+     "nombre": "Lenteja pardina Hacendado 1 kg",
+     "id": "5330",
+     "packs": 1,
+     "precio_unidad": 1.85,
+     "coste": 1.85,
+     "necesidad": 400,
+     "unidad": "g",
+     "seccion": "Despensa",
+     "tienda": "M"
+    },
+    {
+     "clave": "pimenton",
+     "nombre": "Pimentón dulce Hacendado 75 g",
+     "id": "60573",
+     "packs": 1,
+     "precio_unidad": 1.3,
+     "coste": 1.3,
+     "necesidad": 24,
+     "unidad": "g",
+     "seccion": "Despensa",
+     "tienda": "M"
+    }
+   ],
+   "total": 103.66,
+   "desperdicio_perecedero": 0.67
   }
  ],
  "resumen": {
-  "total_8_semanas": 929.98,
-  "media_semana": 116.25,
-  "por_persona_dia": 4.15,
+  "total_semanas": 1212.53,
+  "n_semanas": 10,
+  "media_semana": 121.25,
+  "por_persona_dia": 4.33,
   "por_semana": [
-   165.78,
+   172.48,
    120.82,
-   117.88,
+   124.58,
    100.93,
-   120.36,
-   89.06,
-   108.47,
-   106.68
+   127.06,
+   109.1,
+   128.65,
+   112.77,
+   112.48,
+   103.66
   ],
-  "nota": "Precios reales Mercadona CP 24005 (14/11/2026) salvo lomo de cerdo fresco, salmón y orégano (estimados). No incluye las 5 comidas/cenas libres (marcadas «libre») ni limpieza/higiene."
+  "nota": "Precios reales Mercadona CP 24005 (14/11/2026) salvo lomo de cerdo fresco, salmón y orégano (estimados). No incluye limpieza/higiene ni bebidas azucaradas."
  }
 }

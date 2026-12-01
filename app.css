@@ -100,3 +100,5 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 
 .foto img:not(.ok)~small{display:none}
 .foto img{z-index:1}.foto small{z-index:2}
+
+.msec{margin-top:10px}.msec>b{display:block;font-size:13px;color:var(--accent);text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}

@@ -22,8 +22,19 @@ function estadoInicial() {
           pantry: {}, ya: {}, chk: {}, compras: [], custom: {}, undo: null};
 }
 function cargar() {
-  try { const t = JSON.parse(localStorage.getItem(KEY) || 'null'); if (t && t.v === 1) return Object.assign(estadoInicial(), t); } catch (e) {}
-  return estadoInicial();
+  try {
+    const t = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (t && t.v === 1) {
+      const st = Object.assign(estadoInicial(), t); const ini = planInicial();
+      if (!st.mig10) { // menú de 10 semanas: añade S9-S10 y rellena huecos «Libre» que antes eran festivos
+        for (let i = 0; i < st.plan.length && i < ini.length; i++) { if (st.plan[i].c === 'LIBRE' && ini[i].c !== 'LIBRE') st.plan[i].c = ini[i].c; if (st.plan[i].d === 'LIBRE' && ini[i].d !== 'LIBRE') st.plan[i].d = ini[i].d; }
+        if (st.plan.length < ini.length && st.plan.length % 7 === 0) st.plan = st.plan.concat(ini.slice(st.plan.length));
+        st.mig10 = 1;
+      }
+      return st;
+    }
+  } catch (e) {}
+  const e = estadoInicial(); e.mig10 = 1; return e;
 }
 function guardar() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('No se pudo guardar: almacenamiento lleno'); } }
 const R = id => D.recetas[id] || S.custom[id] || null;
@@ -199,22 +210,55 @@ function vHoy() {
   </div>`;
 }
 
-function vPlan() {
-  const semanas = Math.ceil(S.plan.length / 7); let h = `<div class="top"><div><h1>Plan</h1><p class="sub">Sin fechas: se mueve contigo. Toca un plato para cambiarlo.</p></div></div><div class="stack">`;
-  for (let w = 0; w < semanas; w++) {
-    h += `<div class="card"><h3 style="padding:12px 14px">Semana ${w + 1}</h3>`;
-    for (let i = w * 7; i < Math.min(S.plan.length, w * 7 + 7); i++) {
-      const d = S.plan[i];
-      const lbl = rid => rid === 'LIBRE' ? 'Libre' : esc(R(rid) ? R(rid).nombre : rid);
-      h += `<div class="dia ${i === S.cursor ? 'hoy' : ''} ${i < S.cursor ? 'hecho' : ''}"><div class="dn">Día ${i + 1}${i === S.cursor ? ' · hoy' : ''}${i < S.boughtUntil ? ' · comprado' : ''}</div>
-        <button class="slot ${d.c === 'LIBRE' ? 'libre' : ''}" data-act="slot" data-i="${i}" data-m="c"><i>Comida</i>${lbl(d.c)}</button>
-        <button class="slot ${d.d === 'LIBRE' ? 'libre' : ''}" data-act="slot" data-i="${i}" data-m="d"><i>Cena</i>${lbl(d.d)}</button></div>`;
-    }
-    h += '</div>';
+const SECCIONES = ['Fruta y verdura', 'Carne y pescado', 'Charcutería, lácteos y huevos', 'Panadería', 'Congelados', 'Despensa'];
+function qtySolo(k, n) {
+  const c = cat(k); if (!c) return num(n);
+  if (c.unidad === 'g') return n >= 1000 ? num(n / 1000, 2) + ' kg' : Math.round(n) + ' g';
+  if (c.unidad === 'ml') return n >= 1000 ? num(n / 1000, 2) + ' L' : Math.round(n) + ' ml';
+  return num(n, 1) + ' ud';
+}
+function materialesSemana(w) {
+  const ini = w * 7, fin = Math.min(S.plan.length, ini + 7);
+  const rec = {}, base = {};
+  for (let i = ini; i < fin; i++) for (const rid of [S.plan[i].c, S.plan[i].d]) {
+    const r = rid === 'LIBRE' ? null : R(rid); if (!r) continue;
+    for (const [k, q] of Object.entries(r.ingredientes || {})) rec[k] = (rec[k] || 0) + q;
   }
+  for (const [k, q] of Object.entries(D.base_semanal || {})) base[k] = q * (fin - ini) / 7;
+  return {rec, base};
+}
+function listaMateriales(m) {
+  const coste = Object.entries(m).reduce((a, [k, q]) => a + (cat(k) ? q / cat(k).envase * cat(k).precio : 0), 0);
+  let h = '';
+  for (const sec of SECCIONES) {
+    const ks = Object.keys(m).filter(k => cat(k) && cat(k).seccion === sec && m[k] > 0).sort((a, b) => cat(a).corto.localeCompare(cat(b).corto, 'es'));
+    if (!ks.length) continue;
+    h += `<div class="msec"><b>${esc(sec)}</b>` + ks.map(k => `<div class="row" style="justify-content:space-between;padding:3px 0;border-bottom:1px solid var(--line)"><span>${esc(cat(k).corto.charAt(0).toUpperCase() + cat(k).corto.slice(1))}</span><span class="sub">${esc(qtySolo(k, m[k]))}</span></div>`).join('') + '</div>';
+  }
+  return {h, coste};
+}
+function vPlan() {
+  const semanas = Math.ceil(S.plan.length / 7);
+  const r = route(); const pedida = r.a !== '' && !isNaN(+r.a) ? +r.a : Math.floor(Math.min(S.cursor, S.plan.length - 1) / 7);
+  const w = Math.max(0, Math.min(semanas - 1, pedida));
+  let h = `<div class="top"><div><h1>Plan</h1><p class="sub">Sin fechas. Toca un plato para cambiarlo. Debajo, todo lo que usarás esa semana.</p></div></div>
+    <div class="chips">${Array.from({length: semanas}, (_, k) => `<button data-act="irsemana" data-w="${k}" aria-pressed="${k === w}">S${k + 1}</button>`).join('')}</div><div class="stack">`;
+  h += `<div class="card"><h3 style="padding:12px 14px">Semana ${w + 1}</h3>`;
+  for (let i = w * 7; i < Math.min(S.plan.length, w * 7 + 7); i++) {
+    const d = S.plan[i];
+    const lbl = rid => rid === 'LIBRE' ? 'Libre' : esc(R(rid) ? R(rid).nombre : rid);
+    h += `<div class="dia ${i === S.cursor ? 'hoy' : ''} ${i < S.cursor ? 'hecho' : ''}"><div class="dn">Día ${i + 1}${i === S.cursor ? ' · hoy' : ''}${i < S.boughtUntil ? ' · comprado' : ''}</div>
+      <button class="slot ${d.c === 'LIBRE' ? 'libre' : ''}" data-act="slot" data-i="${i}" data-m="c"><i>Comida</i>${lbl(d.c)}</button>
+      <button class="slot ${d.d === 'LIBRE' ? 'libre' : ''}" data-act="slot" data-i="${i}" data-m="d"><i>Cena</i>${lbl(d.d)}</button></div>`;
+  }
+  h += '</div>';
+  const m = materialesSemana(w); const A = listaMateriales(m.rec), B = listaMateriales(m.base);
+  h += `<div class="card pad stack"><h3 style="margin:0">🧺 Materiales de la semana ${w + 1}</h3>
+    <p class="sub">Todo lo que se usa en las recetas de arriba · ingredientes ≈ ${eur(A.coste)}</p>${A.h || '<p class="sub">Sin recetas esta semana.</p>'}</div>
+    <div class="card pad stack"><h3 style="margin:0">☕ Cesta base de la semana</h3>
+    <p class="sub">Desayunos, meriendas, fruta y café (no dependen de las recetas) · ≈ ${eur(B.coste)}</p>${B.h}</div>`;
   return h + `<div class="row wrap"><button class="btn p grow" data-act="extender">Añadir una semana</button></div></div>`;
 }
-
 function vCompra() {
   const L = calcLista(); const cabecera = `<div class="top"><div><h1>Compra</h1><p class="sub">Días ${L.ini + 1} a ${L.fin} del plan${L.fin <= L.ini ? ' (nada que comprar)' : ''}</p></div></div>`;
   if (L.fin <= L.ini) return cabecera + `<div class="card pad stack"><p>No quedan días sin comprar en el plan.</p><button class="btn p" data-act="extender">Añadir una semana</button></div>`;
@@ -275,7 +319,7 @@ function vMas() {
   <div class="card">${item('#conectar', '🔗', 'Conectar con Mercadona', 'Instalar el marcador que rellena el carro (una sola vez)')}${item('#fotos', '📷', 'Fotos de las recetas', 'Prompts para Gemini y subida de imágenes')}${item('#despensa', '🥫', 'Despensa', 'Lo que ya tienes en casa')}${item('#compras', '🧾', 'Registro de compras', 'Lo que has gastado de verdad')}</div>
   <div class="card pad stack"><h3>Copia de seguridad</h3><p class="sub">Guarda plan, despensa, compras y recetas nuevas. Las fotos propias no van en la copia.</p>
     <div class="row wrap"><button class="btn grow" data-act="exportar">Exportar copia</button><label class="btn grow" style="text-align:center">Importar copia<input type="file" accept="application/json" data-importar hidden></label></div></div>
-  <div class="card pad stack"><h3>Plan</h3><button class="btn" data-act="restablecer">Restablecer el plan de ejemplo</button><p class="sub">Vuelve a la rotación de 8 semanas original y borra lo comprado. No toca recetas nuevas, compras ni despensa.</p></div>
+  <div class="card pad stack"><h3>Plan</h3><button class="btn" data-act="restablecer">Restablecer el plan de ejemplo</button><p class="sub">Vuelve a la rotación de 10 semanas original y borra lo comprado. No toca recetas nuevas, compras ni despensa.</p></div>
   <div class="card pad"><h3>Acerca de</h3><p class="sub">Menú Casa. Precios de Mercadona León (24005) tomados el 14/11/2026 desde tienda.mercadona.es; los lomos de cerdo fresco, el salmón y el orégano son estimados. Las fotos son orientativas.</p></div></div>`;
 }
 
@@ -394,6 +438,7 @@ const ACT = {
     const d = S.plan.splice(S.cursor, 1)[0]; S.plan.push(d); if (S.boughtUntil > S.cursor) S.boughtUntil--;
     guardar(); render(); toast('Movido al final del plan');
   },
+  irsemana(el) { location.hash = '#plan/' + el.dataset.w; },
   extender() {
     const w = Math.floor(S.plan.length / 7) % D.semanas.length;
     D.semanas[w].dias.forEach(d => S.plan.push({c: d.comida === 'FESTIVO' ? 'LIBRE' : d.comida, d: d.cena === 'FESTIVO' ? 'LIBRE' : d.cena}));
